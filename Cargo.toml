@@ -1,0 +1,30 @@
+[package]
+name = "win11-font-manager"
+version = "1.0.0"
+edition = "2021"
+description = "企业级 Win11 字体管理器 - 真实预览 + 批量卸载 + 备份恢复"
+license = "MIT"
+
+[features]
+default = []
+# 启用本地字体加载功能
+local_fonts = []
+
+[dependencies]
+iced = { version = "0.13.1", features = ["advanced", "image", "tokio"] }
+iced_aw = { version = "0.12.2", features = ["card"] }
+font-loader = "0.11.0"
+winreg = "0.55.0"
+elevate = "0.6.1"
+rfd = "0.15.4"
+tokio = { version = "1.48.0", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+lazy_static = "1.4.0"
+dirs = "4.0.0"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+] }

@@ -1,0 +1,21 @@
+{
+  "backup_path": "D:\\Dev\\workspace\\rustws\\11\\cli\\fb",
+  "app_settings": {
+    "auto_backup": true,
+    "backup_on_startup": false,
+    "max_backup_size_mb": 1024,
+    "backup_retention_days": 30
+  },
+  "ui_settings": {
+    "theme": "system",
+    "font_size": 14,
+    "show_font_preview": true,
+    "confirm_before_uninstall": true
+  },
+  "system_settings": {
+    "log_level": "info",
+    "max_concurrent_operations": 3,
+    "temp_directory": "",
+    "registry_backup": true
+  }
+}
